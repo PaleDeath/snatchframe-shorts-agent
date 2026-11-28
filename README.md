@@ -17,7 +17,7 @@ This is the exact setup behind [@snatchframeclips](https://www.youtube.com/@snat
 ## What it does
 
 ```mermaid
-flowchart LR
+flowchart TD
   A[Find streams<br/>clipwatch find / wait_live.sh] --> B[Record live<br/>keep_live.sh + clipwatch live]
   B --> C[Spot moments<br/>chat spikes + loudness]
   C --> D[Agent reviews<br/>frame sheets + transcript]
