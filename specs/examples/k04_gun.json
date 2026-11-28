@@ -1,0 +1,65 @@
+{
+ "id": "k04_gun",
+ "folder": "$CLIPS_DIR/2026-11-21_0649_Kai_Cenat_Live_dSDUAAr-w_g",
+ "notes_src": "p0-p2 from k04_gun_raw (cutrec at rec 3:19:20, 270 s; its only static stretches 93-104 s and 251 s are outside the used ranges); p3 cutrec at rec 3:23:51 (0 freezes)",
+ "parts": [
+  [
+   "raw",
+   222.5,
+   225.0
+  ],
+  [
+   "raw",
+   201.5,
+   212.2
+  ],
+  [
+   "raw",
+   220.3,
+   234.5
+  ],
+  [
+   "rec",
+   0.5,
+   15.0
+  ]
+ ],
+ "vo_label": "",
+ "hook": [
+  "KAI CENAT FROZE",
+  "WITH THE GUN IN GTA 6"
+ ],
+ "hook_until": 2.5,
+ "topic": "KAI CENAT \u00b7 GTA 6 FINALE",
+ "punches": [
+  18.4
+ ],
+ "vo": [
+  [
+   17.8,
+   "He aimed at Tia instead."
+  ],
+  [
+   27.4,
+   "The gun was empty anyway."
+  ]
+ ],
+ "cap_fixes": [
+  [
+   "HIM AND YAMO",
+   "ANDIAMO"
+  ],
+  [
+   "MASSAGE ATTORNEY WE SEE",
+   "MASSAGGIATORE IN VC"
+  ],
+  [
+   "FUCKING",
+   "F***ING"
+  ],
+  [
+   "FUCK",
+   "F***"
+  ]
+ ]
+}

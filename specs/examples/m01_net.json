@@ -1,0 +1,80 @@
+{
+ "id": "m01_net",
+ "folder": "$CLIPS_DIR/2026-11-21_1617_Marlon_0QcKebKpxEo",
+ "notes_src": "m01_raw = cutrec rec 770 s +140 s (0 freezes). p0 = net slams into tower (cold open), p1 holy shit, p2 heli explodes, p3 tank, p4 pull up Kevin, p5 timed it perfect",
+ "parts": [
+  [
+   "raw",
+   77.3,
+   84.0
+  ],
+  [
+   "raw",
+   8.0,
+   13.0
+  ],
+  [
+   "raw",
+   40.0,
+   44.0
+  ],
+  [
+   "raw",
+   62.0,
+   68.0
+  ],
+  [
+   "raw",
+   86.0,
+   93.0
+  ],
+  [
+   "raw",
+   104.0,
+   111.0
+  ]
+ ],
+ "hook": [
+  "MARLON IS HANGING",
+  "FROM A HELICOPTER"
+ ],
+ "hook_until": 3.2,
+ "topic": "MARLON · GTA 6 FINAL MISSION",
+ "punches": [
+  2.2
+ ],
+ "vo": [
+  [
+   7.0,
+   "Final mission. The whole crew is dangling under a helicopter."
+  ],
+  [
+   29.0,
+   "And Kevin still can't fly."
+  ]
+ ],
+ "cap_fixes": [
+  [
+   "FUCKING",
+   "F***ING"
+  ],
+  [
+   "FUCKIN'",
+   "F***IN'"
+  ],
+  [
+   "FUCK",
+   "F***"
+  ],
+  [
+   "SHIT",
+   "SH*T"
+  ]
+ ],
+ "cam": [
+  0.0,
+  0.0,
+  0.288,
+  0.284
+ ]
+}

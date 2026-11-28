@@ -1,0 +1,67 @@
+{
+ "id": "k07_end",
+ "folder": "$CLIPS_DIR/2026-11-21_1249_Kai_Cenat_Live_dSDUAAr-w_g",
+ "notes_src": "all parts from k07_raw (cutrec at 2nd-part rec 0:53:50, 400 s; A/V 0/0; 0 freezes). Credits song 'Dogs on the Run' starts ~212 s -> excluded. Close-up gore (~152 s) excluded.",
+ "parts": [
+  [
+   "raw",
+   140.3,
+   145.0
+  ],
+  [
+   "raw",
+   53.0,
+   62.2
+  ],
+  [
+   "raw",
+   82.0,
+   88.5
+  ],
+  [
+   "raw",
+   119.8,
+   127.0
+  ],
+  [
+   "raw",
+   137.0,
+   146.0
+  ],
+  [
+   "raw",
+   166.0,
+   172.0
+  ]
+ ],
+ "vo_label": "",
+ "hook": [
+  "KAI CHOSE DIFFERENTLY",
+  "SAME ENDING AS SPEED"
+ ],
+ "hook_until": 4.7,
+ "topic": "KAI CENAT \u00b7 GTA 6 ENDING",
+ "punches": [
+  3.6
+ ],
+ "vo": [
+  [
+   13.9,
+   "Kai froze with the gun and helped the family. Speed didn't."
+  ],
+  [
+   36.6,
+   "Same ending anyway."
+  ]
+ ],
+ "cap_fixes": [
+  [
+   "FUCKING",
+   "F***ING"
+  ],
+  [
+   "FUCK",
+   "F***"
+  ]
+ ]
+}

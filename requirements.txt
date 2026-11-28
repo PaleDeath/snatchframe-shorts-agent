@@ -1,0 +1,3 @@
+# tools/.venv: pipeline extras (the skill installs its own heavy deps)
+edge-tts>=7.0
+playwright>=1.49

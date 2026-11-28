@@ -1,0 +1,107 @@
+{
+ "id": "a08_list7",
+ "folder": "$CLIPS_DIR/2026-11-19_1247_Kai_Cenat_Live_VZqAPdUvqnQ",
+ "parts": [
+  [
+   "0:33:16-0:34:02",
+   23.0,
+   27.0
+  ],
+  [
+   "1:56:55-1:57:45",
+   10.0,
+   14.0
+  ],
+  [
+   "3:08:15-3:09:45",
+   41.5,
+   45.5
+  ],
+  [
+   "2:01:26-2:02:20",
+   19.5,
+   23.5
+  ],
+  [
+   "4:29:30-4:31:45",
+   12.8,
+   16.3
+  ],
+  [
+   "3:55:16-3:56:12",
+   41.0,
+   45.0
+  ],
+  [
+   "9:43:53-9:44:46",
+   42.6,
+   48.6
+  ]
+ ],
+ "hook": [
+  "7 THINGS GTA 6 LETS YOU DO",
+  "THAT GTA 5 NEVER DID"
+ ],
+ "hook_until": 2.6,
+ "topic": "GTA 6 \u00b7 TOP 7",
+ "vo": [
+  [
+   0.3,
+   "Seven. Babies exist now."
+  ],
+  [
+   4.2,
+   "Six. The game tracks if you're a psycho."
+  ],
+  [
+   8.2,
+   "Five. Scan a car before you steal it."
+  ],
+  [
+   12.2,
+   "Four. Get busted, lose all your cash."
+  ],
+  [
+   16.2,
+   "Three. A real gym that makes you stronger."
+  ],
+  [
+   19.7,
+   "Two. A whole world under the ocean."
+  ],
+  [
+   23.7,
+   "One. An actual Bigfoot quest."
+  ],
+  [
+   26.6,
+   "Which one got you?"
+  ]
+ ],
+ "callouts": [
+  [
+   2940,
+   1200,
+   900,
+   600,
+   [
+    [
+     9.8,
+     11.9
+    ]
+   ]
+  ],
+  [
+   2740,
+   1830,
+   1100,
+   330,
+   [
+    [
+     16.3,
+     19.5
+    ]
+   ]
+  ]
+ ]
+}

@@ -1,0 +1,9 @@
+Install the "GTA Clipping Studio" skill for me.
+
+The unzipped folder is here: C:\Users\YOU\Downloads\gta-clip-studio   <- change this to your path
+
+1. Copy that whole folder to my Claude skills folder: ~/.claude/skills/gta-clip-studio
+   (Windows: C:\Users\<me>\.claude\skills\gta-clip-studio). If it already exists, keep my config.json and .env.
+2. Read ~/.claude/skills/gta-clip-studio/SKILL.md and follow "0. Install (automatic, always first)". Tell me what
+   will be installed, then install everything once I say OK.
+3. When the check says READY, tell me how to use it in two lines. When I paste a YouTube, Twitch or Kick link, ask me the three sound options first (in-game sound only, in-game sound + your male/female voice-over, in-game sound + my own voice), then the editing style (GTA 6 Neon Style or Vice City Clean Reel), then facecam or faceless (the streamer's face cam on top with the gameplay below, or gameplay only with no face cam), then how many clips.

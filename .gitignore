@@ -1,0 +1,23 @@
+# media and per-run output
+*.mp4
+*.ts
+*.mp3
+*.jpg
+!docs/**/*.jpg
+work/
+READY_TO_POST/
+research/TOPICS.md
+specs/*.json
+!specs/examples/*.json
+# environments
+tools/.venv/
+skills/gta-clip-studio/.venv/
+skills/gta-clip-studio/node_modules/
+skills/gta-clip-studio/.browsers/
+skills/gta-clip-studio/config.json
+skills/gta-clip-studio/.installed
+skills/gta-clip-studio/.env
+skills/gta-clip-studio/scripts/.gpu.lock
+.env
+__pycache__/
+.playwright-mcp/
