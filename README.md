@@ -54,6 +54,7 @@ flowchart TD
 3. **Connect the posting browser.** Add the Playwright MCP server to Claude Code, open it once and sign in to YouTube yourself. Put your channel ID in `studio/*.js` ([docs/04-posting.md](docs/04-posting.md)).
 4. **Open Claude Code in this folder.** The agent reads [AGENTS.md](AGENTS.md), its operating manual, and you can say:
    - "Find the biggest GTA 6 streams live right now and clip the best one."
+   - "Clip the best moments from this finished stream / video: <url>." (YouTube, Twitch or Kick)
    - "Make a Short from this moment: <url> at 1:23:40."
    - "Review the channel's numbers and update the strategy."
 
@@ -73,6 +74,7 @@ docs/                  setup, live clipping, making Shorts, posting, review loop
 
 1. [Setup](docs/01-setup.md): what to install, environment variables, disk space
 2. [Live clipping](docs/02-live-clipping.md): picking streamers, recording, detection settings, batching, stopping cleanly
+   - [Finished streams and any video](docs/02b-clip-finished-videos.md): chat replay spikes, "Most replayed", transcript scan, cutting exact ranges in 4K
 3. [Making Shorts](docs/03-making-shorts.md): the spec format, cold opens, voice-over, callouts, SFX, QA and sync checks
 4. [Posting](docs/04-posting.md): the YouTube Studio automation, scheduling, thumbnails, copyright checks, limits
 5. [The review loop](docs/05-review-loop.md): how the agent reads the channel and rewrites the strategy
